@@ -1,5 +1,7 @@
 # RR Turbo — Update
 
+**Version:** 1.0.0
+
 Keeps your **RR Turbo** PC on a current, **security-supported** version of
 Windows. A veteran-owned 501(c)(3) nonprofit —
 [Renewable Revolt](https://renewablerevolt.org).
